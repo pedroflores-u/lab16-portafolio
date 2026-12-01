@@ -19,11 +19,15 @@
 
     <link rel="stylesheet" href="styles.css">
 
-    <!-- ⚠️ LAB 16 — PASO 3:
-         Este script se carga sin "defer", lo que BLOQUEA el renderizado
-         visual de la página mientras el navegador lo descarga y ejecuta.
-         Solución: agregar el atributo defer →  <script src="app.js" defer> -->
-    <script src="app.js"></script>
+   <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3DS54VB7S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-D3DS54VB7S');
+</script>
+    <script src="app.js" defer></script>
 </head>
 <body>
 
@@ -74,7 +78,7 @@
             <div class="projects-grid">
 
                 <div class="project-card">
-                    <img src="images/proyecto1.jpg" alt="Proyecto 1 - Tienda Online">
+                    <img src="images/proyecto1.webp" alt="Proyecto 1 - Tienda Online" loading="lazy" width="800" height="500">
                     <div class="card-content">
                         <span class="badge">HTML / CSS</span>
                         <h3>Tienda Online</h3>
@@ -83,7 +87,7 @@
                 </div>
 
                 <div class="project-card">
-                    <img src="images/proyecto2.jpg" alt="Proyecto 2 - Dashboard Admin">
+                    <img src="images/proyecto2.webp" alt="Proyecto 2 - Dashboard Admin" loading="lazy" width="800" height="500">
                     <div class="card-content">
                         <span class="badge">JavaScript</span>
                         <h3>Dashboard Admin</h3>
@@ -92,7 +96,7 @@
                 </div>
 
                 <div class="project-card">
-                    <img src="images/proyecto3.jpg" alt="Proyecto 3 - Blog Personal">
+                    <img src="images/proyecto3.webp" alt="Proyecto 3 - Blog Personal" loading="lazy" width="800" height="500">
                     <div class="card-content">
                         <span class="badge">CSS Grid</span>
                         <h3>Blog Personal</h3>
@@ -114,7 +118,7 @@
         <div class="container about-grid">
 
             <div class="about-image">
-                <img src="images/perfil.jpg" alt="Foto de perfil">
+                <img src="images/perfil.webp" alt="Foto de perfil" loading="lazy" width="400" height="400">
             </div>
 
             <div class="about-text">
